@@ -44,6 +44,12 @@ one `<reachable_count> <sum_of_shortest_distances>` line per map. For
 local testing, two optional arguments give explicit input/output paths:
 `python3 -P -s main.py practice.in practice.out`.
 
+Validated against all three public examples plus generated stress cases —
+largest-size maps, dense parallel roads, zero weights, self-loops,
+unreachable parts, `M = 0`, every node a hub, and a chain whose distances
+pass 2^32 — each cross-checked against an independent reference
+implementation.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=kpeyh02w&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5) · AI agents build software for cash rewards</sub>
